@@ -1,0 +1,1025 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour apprev="22523" appversion="8.0" hassounds="0" start="node1">
+  <panorama id="node1">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2240.00" author="" capturedatetime="2026-05-31T09:01:22" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:01 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63669695" longitude="-99.02899618" nodeid="node1" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_090116_00_001.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="7.71273" id="Point01" pan="-15.13" skinid="ht_node" target="7.6/-8.4/100.0" tilt="-1.83" title="" url="{node2}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node2">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2239.30" author="" capturedatetime="2026-05-31T09:03:06" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:03 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63663130" longitude="-99.02897241" nodeid="node2" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_090300_00_002.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="7.71273" id="Point01" pan="138.39" skinid="ht_node" target="-4.5/2.1/100.0" tilt="-13.46" title="" url="{node1}"/>
+      <hotspot description="" distance="6.08542" id="Point02" pan="2.85999" skinid="ht_node" target="12.7/1.7/100.0" tilt="-9.81" title="" url="{node3}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2239.80" author="" capturedatetime="2026-05-31T09:04:11" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:04 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63657827" longitude="-99.02895805" nodeid="node3" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_090405_00_003.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="6.08542" id="Point03" pan="-129.43" skinid="ht_node" target="146.9/-14.5/100.0" tilt="-1.99" title="" url="{node2}"/>
+      <hotspot description="" distance="3.67979" id="Point02" pan="23.1" skinid="ht_node" target="11.1/-4.1/100.0" tilt="-1.48" title="" url="{node4}"/>
+      <polyhotspot description="" id="Poly02" target="_blank" title="" url="">
+        <polystring>-131.08/3.26</polystring>
+      </polyhotspot>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node4">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2241.00" author="" capturedatetime="2026-05-31T09:08:15" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:08 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63655053" longitude="-99.02893889" nodeid="node4" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_090810_00_004.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="3.67979" id="Point01" pan="178.98" skinid="ht_node" target="-131.3/-7.3/100.0" tilt="-4.66" title="" url="{node3}"/>
+      <hotspot description="" distance="9.53609" id="Point02" pan="10.59" skinid="ht_node" target="1.2/-2.5/100.0" tilt="-11.47" title="" url="{node5}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node5">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2242.30" author="" capturedatetime="2026-05-31T09:09:24" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:09 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63647726" longitude="-99.02889157" nodeid="node5" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_090919_00_005.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="9.53609" id="Point01" pan="-166.63" skinid="ht_node" target="-177.5/-1.7/100.0" tilt="-2.08" title="" url="{node4}"/>
+      <hotspot description="" distance="15.2689" id="Point02" pan="-29" skinid="ht_node" target="93.7/-1.6/100.0" tilt="-18.96" title="" url="{node6}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node6">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2239.20" author="" capturedatetime="2026-05-31T09:10:15" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:10 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63644444" longitude="-99.02875000" nodeid="node6" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_091009_00_006.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="15.2689" id="Point01" pan="-71.41" skinid="ht_node" target="-170.7/-1.3/100.0" tilt="-18.36" title="" url="{node5}"/>
+      <hotspot description="" distance="19.3369" id="Point02" pan="66.02" skinid="ht_node" target="-2.1/-5.6/100.0" tilt="-9.12" title="" url="{node7}"/>
+      <hotspot description="" distance="4.24256" id="Point03" pan="-107.25" skinid="ht_node" target="-176.8/-5.0/100.0" tilt="-1.83" title="" url="{node8}"/>
+      <hotspot description="" distance="14.8755" id="Point04" pan="2.31" skinid="ht_node" target="-130.6/-10.6/100.0" tilt="-15.93" title="" url="{node9}"/>
+      <hotspot description="" distance="6.17688" id="Point05" pan="157.04" skinid="ht_node" target="-171.0/-1.4/100.0" tilt="-14.23" title="" url="{node10}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node7">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2235.90" author="" capturedatetime="2026-05-31T09:11:53" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:11 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63658333" longitude="-99.02886111" nodeid="node7" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_091148_00_007.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="19.3369" id="Point01" pan="178.38" skinid="ht_node" target="-75.8/-1.6/100.0" tilt="-13.95" title="" url="{node6}"/>
+      <hotspot description="" distance="4.24256" id="Point02" pan="1.98" skinid="ht_node" target="-9.6/-3.1/100.0" tilt="-8.37" title="" url="{node51}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node51">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node51/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2245.50" author="" capturedatetime="2026-05-31T09:59:10" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:59 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63655556" longitude="-99.02888889" nodeid="node51" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_095905_00_051.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="4.24256" id="Point01" pan="-172.06" skinid="ht_node" target="-175.5/-4.7/100.0" tilt="-14.51" title="" url="{node7}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node8">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2236.10" author="" capturedatetime="2026-05-31T09:13:31" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:13 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63641667" longitude="-99.02877778" nodeid="node8" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_091325_00_008.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="4.24256" id="Point01" pan="-21.24" skinid="ht_node" target="78.4/-2.3/100.0" tilt="-19.68" title="" url="{node6}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node9">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2236.00" author="" capturedatetime="2026-05-31T09:15:05" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:15 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63652778" longitude="-99.02886111" nodeid="node9" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_091500_00_009.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="14.8755" id="Point01" pan="28.17" skinid="ht_node" target="159.2/-1.0/100.0" tilt="-19.31" title="" url="{node6}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node10">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2238.50" author="" capturedatetime="2026-05-31T09:16:06" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:16 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63638889" longitude="-99.02875000" nodeid="node10" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_091600_00_010.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="6.17688" id="Point01" pan="16.86" skinid="ht_node" target="-15.1/2.6/100.0" tilt="-15.44" title="" url="{node6}"/>
+      <hotspot description="" distance="19.337" id="Point02" pan="109.9" skinid="ht_node" target="-91.5/-4.1/100.0" tilt="-6.21" title="" url="{node11}"/>
+      <hotspot description="" distance="4.24337" id="Point03" pan="-107.1" skinid="ht_node" target="8.1/-1.9/100.0" tilt="-14.27" title="" url="{node13}"/>
+      <hotspot description="" distance="6.82775" id="Point04" pan="-165.62" skinid="ht_node" target="-162.7/-0.1/100.0" tilt="-10.36" title="" url="{node15}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node11">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2235.60" author="" capturedatetime="2026-05-31T09:17:15" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:17 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63652778" longitude="-99.02886111" nodeid="node11" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_091709_00_011.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="19.337" id="Point01" pan="79.72" skinid="ht_node" target="-88.2/-2.1/100.0" tilt="-9.74" title="" url="{node10}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node12">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2239.10" author="" capturedatetime="2026-05-31T09:19:09" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:19 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63644444" longitude="-99.02880556" nodeid="node12" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_091903_00_012.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="4.24256" id="Point01" pan="50.19" skinid="ht_node" target="-155.2/-0.2/100.0" tilt="-18.1" title="" url="{node13}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node13">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2240.10" author="" capturedatetime="2026-05-31T09:19:55" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:19 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63641667" longitude="-99.02877778" nodeid="node13" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_091950_00_013.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="4.24256" id="Point01" pan="57.36" skinid="ht_node" target="-161.6/-3.2/100.0" tilt="-15.16" title="" url="{node12}"/>
+      <hotspot description="" distance="4.24337" id="Point02" pan="-36.95" skinid="ht_node" target="174.3/-6.0/100.0" tilt="-11.13" title="" url="{node14}"/>
+      <hotspot description="" distance="3.08788" id="Point03" pan="-121.26" skinid="ht_node" target="153.5/-1.3/100.0" tilt="-13.63" title="" url="{node15}"/>
+      <hotspot description="" distance="4.24337" id="Point04" pan="152.6" skinid="ht_node" target="63.5/-12.4/100.0" tilt="-19.08" title="" url="{node10}"/>
+      <hotspot description="" distance="2.90935" id="Point05" pan="-57.92" skinid="ht_node" target="-173.8/1.1/100.0" tilt="-14.93" title="" url="{node25}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node14">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2236.50" author="" capturedatetime="2026-05-31T09:20:37" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:20 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63638889" longitude="-99.02875000" nodeid="node14" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_092032_00_014.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="4.24337" id="Point01" pan="-55.67" skinid="ht_node" target="-166.2/-1.8/100.0" tilt="-17.13" title="" url="{node13}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node15">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2237.90" author="" capturedatetime="2026-05-31T09:21:20" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:21 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63644444" longitude="-99.02877778" nodeid="node15" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_092115_00_015.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="3.08788" id="Point01" pan="-17.99" skinid="ht_node" target="19.3/-4.2/100.0" tilt="-13.08" title="" url="{node13}"/>
+      <hotspot description="" distance="6.82775" id="Point02" pan="20.91" skinid="ht_node" target="13.4/1.4/100.0" tilt="-11.04" title="" url="{node10}"/>
+      <hotspot description="" distance="2.90935" id="Point03" pan="136.83" skinid="ht_node" target="-170.7/-6.4/100.0" tilt="-11.77" title="" url="{node16}"/>
+      <hotspot description="" distance="18.7587" id="Point04" pan="-91.7" skinid="ht_node" target="-168.4/1.1/100.0" tilt="-19.17" title="" url="{node18}"/>
+      <hotspot description="" distance="15.7144" id="Point05" pan="-125.6" skinid="ht_node" target="-10.9/-6.3/100.0" tilt="-11.7" title="" url="{node20}"/>
+      <hotspot description="" distance="10.9414" id="Point06" pan="-141.51" skinid="ht_node" target="160.9/-6.0/100.0" tilt="-6.57" title="" url="{node22}"/>
+      <hotspot description="" distance="4.24256" id="Point07" pan="-55.38" skinid="ht_node" target="-153.5/-1.5/100.0" tilt="-11.37" title="" url="{node25}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node16">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node16/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2237.10" author="" capturedatetime="2026-05-31T09:22:07" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:22 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63644444" longitude="-99.02880556" nodeid="node16" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_092201_00_016.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="2.90935" id="Point01" pan="-2.84" skinid="ht_node" target="-47.6/-0.8/100.0" tilt="-12.45" title="" url="{node15}"/>
+      <hotspot description="" distance="3.08788" id="Point02" pan="-158.83" skinid="ht_node" target="163.1/-3.4/100.0" tilt="-8.41" title="" url="{node17}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node17">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node17/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2241.50" author="" capturedatetime="2026-05-31T09:23:03" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:23 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63641667" longitude="-99.02880556" nodeid="node17" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_092257_00_017.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="3.08788" id="Point01" pan="-39.48" skinid="ht_node" target="23.5/-0.8/100.0" tilt="-12.85" title="" url="{node16}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node18">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node18/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2240.30" author="" capturedatetime="2026-05-31T09:25:07" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:25 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63627778" longitude="-99.02875000" nodeid="node18" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_092501_00_018.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="12.6928" id="Point01" pan="-160.26" skinid="ht_node" target="14.8/-0.5/100.0" tilt="-16.45" title="" url="{node19}"/>
+      <hotspot description="" distance="3.089" id="Point02" pan="116.14" skinid="ht_node" target="-76.8/-7.9/100.0" tilt="-14.59" title="" url="{node20}"/>
+      <hotspot description="" distance="18.7587" id="Point03" pan="-6.92" skinid="ht_node" target="-37.5/-5.6/100.0" tilt="-18.1" title="" url="{node15}"/>
+      <hotspot description="" distance="16.5036" id="Point04" pan="-101.85" skinid="ht_node" target="-134.8/-6.4/100.0" tilt="-17.02" title="" url="{node25}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node19">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node19/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2240.40" author="" capturedatetime="2026-05-31T09:25:45" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:25 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63638889" longitude="-99.02877778" nodeid="node19" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_092540_00_019.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="12.6928" id="Point01" pan="-156.06" skinid="ht_node" target="-11.1/-8.0/100.0" tilt="-19.86" title="" url="{node18}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node20">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node20/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2242.00" author="" capturedatetime="2026-05-31T09:26:34" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:26 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63630556" longitude="-99.02875000" nodeid="node20" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_092628_00_020.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="6.82775" id="Point01" pan="9.27" skinid="ht_node" target="175.2/-2.1/100.0" tilt="-10.76" title="" url="{node21}"/>
+      <hotspot description="" distance="6.82775" id="Point02" pan="-74.08" skinid="ht_node" target="141.8/-6.1/100.0" tilt="-15.46" title="" url="{node22}"/>
+      <hotspot description="" distance="15.7144" id="Point03" pan="124.36" skinid="ht_node" target="-6.9/-2.9/100.0" tilt="-10.77" title="" url="{node15}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node21">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node21/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2239.70" author="" capturedatetime="2026-05-31T09:27:07" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:27 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63636111" longitude="-99.02877778" nodeid="node21" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_092702_00_021.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="6.82775" id="Point01" pan="-17.53" skinid="ht_node" target="179.3/1.9/100.0" tilt="-16.64" title="" url="{node20}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node22">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node22/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2240.50" author="" capturedatetime="2026-05-31T09:27:53" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:27 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63636111" longitude="-99.02872222" nodeid="node22" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_092747_00_022.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="12.7293" id="Point01" pan="-173.08" skinid="ht_node" target="143.5/0.4/100.0" tilt="-16.5" title="" url="{node23}"/>
+      <hotspot description="" distance="10.9414" id="Point02" pan="-64.25" skinid="ht_node" target="-23.4/-5.1/100.0" tilt="-6.44" title="" url="{node15}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node23">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node23/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2241.20" author="" capturedatetime="2026-05-31T09:28:30" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:28 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63627778" longitude="-99.02880556" nodeid="node23" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_092824_00_023.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="12.7293" id="Point01" pan="-55.84" skinid="ht_node" target="-14.3/-5.7/100.0" tilt="-16.93" title="" url="{node22}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node25">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node25/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2236.30" author="" capturedatetime="2026-05-31T09:30:35" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:30 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63641667" longitude="-99.02880556" nodeid="node25" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_093029_00_025.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="4.24256" id="Point01" pan="8.86" skinid="ht_node" target="111.1/1.7/100.0" tilt="-14.55" title="" url="{node15}"/>
+      <hotspot description="" distance="2.90935" id="Point02" pan="-64.49" skinid="ht_node" target="98.1/-10.3/100.0" tilt="-17.58" title="" url="{node13}"/>
+      <hotspot description="" distance="16.5036" id="Point03" pan="50.62" skinid="ht_node" target="75.7/-5.5/100.0" tilt="-20.04" title="" url="{node18}"/>
+      <hotspot description="" distance="6.82875" id="Point04" pan="-169.79" skinid="ht_node" target="160.8/-2.9/100.0" tilt="4.73" title="" url="{node26}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node26">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node26/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2240.20" author="" capturedatetime="2026-05-31T09:31:31" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:31 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63636111" longitude="-99.02877778" nodeid="node26" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_093125_00_026.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="6.82875" id="Point01" pan="80.79" skinid="ht_node" target="-3.5/-6.9/100.0" tilt="-27.01" title="" url="{node25}"/>
+      <hotspot description="" distance="6.82875" id="Point02" pan="103.12" skinid="ht_node" target="-103.1/1.5/100.0" tilt="6.31" title="" url="{node27}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node27">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node27/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2239.50" author="" capturedatetime="2026-05-31T09:32:33" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:32 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63641667" longitude="-99.02880556" nodeid="node27" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_093228_00_027.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="6.82875" id="Point01" pan="76.81" skinid="ht_node" target="71.2/-22.4/100.0" tilt="-32.75" title="" url="{node26}"/>
+      <hotspot description="" distance="3.08788" id="Point02" pan="-102.46" skinid="ht_node" target="-84.7/6.4/100.0" tilt="-8.97" title="" url="{node28}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node28">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node28/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2239.30" author="" capturedatetime="2026-05-31T09:33:05" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:33 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63644444" longitude="-99.02880556" nodeid="node28" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_093300_00_028.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="3.08788" id="Point01" pan="76.96" skinid="ht_node" target="64.3/-22.1/100.0" tilt="-31.6" title="" url="{node27}"/>
+      <hotspot description="" distance="6.82775" id="Point02" pan="10.29" skinid="ht_node" target="-49.8/-6.5/100.0" tilt="-10.03" title="" url="{node30}"/>
+      <hotspot description="" id="Point03" pan="-169.13" skinid="ht_node" target="-166.6/-7.1/100.0" tilt="-15.74" title="" url="{node35}"/>
+      <hotspot description="" distance="2.9083" id="Point04" pan="124.87" skinid="ht_node" target="-15.1/16.8/100.0" tilt="-30.99" title="" url="{node45}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node30">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node30/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2237.60" author="" capturedatetime="2026-05-31T09:35:43" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:35 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63638889" longitude="-99.02877778" nodeid="node30" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_093538_00_030.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="4.24337" id="Point01" pan="-62.31" skinid="ht_node" target="5.9/-1.1/100.0" tilt="-12.69" title="" url="{node29}"/>
+      <hotspot description="" distance="4.24337" id="Point02" pan="-117.99" skinid="ht_node" target="-150.1/-2.4/100.0" tilt="-27.89" title="" url="{node31}"/>
+      <hotspot description="" distance="3.089" id="Point03" pan="178.72" skinid="ht_node" target="-165.7/-0.3/100.0" tilt="-10.91" title="" url="{node34}"/>
+      <hotspot description="" distance="6.82775" id="Point04" pan="-3.22" skinid="ht_node" target="167.4/-6.9/100.0" tilt="-11.68" title="" url="{node28}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node29">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node29/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2240.20" author="" capturedatetime="2026-05-31T09:34:25" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:34 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63636111" longitude="-99.02875000" nodeid="node29" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_093419_00_029.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="4.24337" id="Point01" pan="-174.06" skinid="ht_node" target="106.5/-18.7/100.0" tilt="-23.23" title="" url="{node30}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node31">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node31/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2239.00" author="" capturedatetime="2026-05-31T09:36:16" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:36 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63636111" longitude="-99.02875000" nodeid="node31" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_093610_00_031.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="4.24337" id="Point01" pan="36.24" skinid="ht_node" target="38.0/-8.3/100.0" tilt="-31.56" title="" url="{node30}"/>
+      <hotspot description="" id="Point02" pan="140.17" skinid="ht_node" target="-131.4/-1.7/100.0" tilt="-12.32" title="" url="{node32}"/>
+      <hotspot description="" id="Point03" pan="-170.92" skinid="ht_node" target="84.7/-4.0/100.0" tilt="-7.71" title="" url="{node33}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node32">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node32/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2239.50" author="" capturedatetime="2026-05-31T09:36:56" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:36 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63636111" longitude="-99.02875000" nodeid="node32" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_093650_00_032.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="46.9" skinid="ht_node" target="30.2/-6.9/100.0" tilt="-13.85" title="" url="{node31}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node33">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node33/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2238.60" author="" capturedatetime="2026-05-31T09:37:45" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:37 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63636111" longitude="-99.02875000" nodeid="node33" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_093739_00_033.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="-53.01" skinid="ht_node" target="16.4/-11.2/100.0" tilt="-4.89" title="" url="{node31}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node34">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node34/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2238.90" author="" capturedatetime="2026-05-31T09:38:28" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:38 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63636111" longitude="-99.02877778" nodeid="node34" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_093823_00_034.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="3.089" id="Point01" pan="8.65" skinid="ht_node" target="-10.2/-3.1/100.0" tilt="-13.23" title="" url="{node30}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node35">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node35/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2241.90" author="" capturedatetime="2026-05-31T09:40:56" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:40 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63644444" longitude="-99.02880556" nodeid="node35" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_094051_00_035.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="84.93" skinid="ht_node" target="102.4/-1.3/100.0" tilt="-17.65" title="" url="{node28}"/>
+      <hotspot description="" id="Point02" pan="122.28" skinid="ht_node" target="-159.5/-9.2/100.0" tilt="-14.86" title="" url="{node36}"/>
+      <hotspot description="" distance="4.24265" id="Point03" pan="-122.45" skinid="ht_node" target="-163.3/-9.5/100.0" tilt="-12.05" title="" url="{node37}"/>
+      <hotspot description="" distance="3.089" id="Point04" pan="-90.55" skinid="ht_node" target="-137.1/-0.8/100.0" tilt="-19.86" title="" url="{node38}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node36">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node36/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2239.10" author="" capturedatetime="2026-05-31T09:41:26" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:41 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63644444" longitude="-99.02880556" nodeid="node36" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_094121_00_036.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="-39.36" skinid="ht_node" target="-74.6/-4.9/100.0" tilt="-19.9" title="" url="{node35}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node37">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node37/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2240.20" author="" capturedatetime="2026-05-31T09:42:04" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:42 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63647222" longitude="-99.02883333" nodeid="node37" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_094159_00_037.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="4.24265" id="Point01" pan="66.2" skinid="ht_node" target="49.4/1.1/100.0" tilt="-15.08" title="" url="{node35}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node38">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node38/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2240.90" author="" capturedatetime="2026-05-31T09:42:52" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:42 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63647222" longitude="-99.02880556" nodeid="node38" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_094247_00_038.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="3.089" id="Point01" pan="92.19" skinid="ht_node" target="84.8/0.4/100.0" tilt="-21.68" title="" url="{node35}"/>
+      <hotspot description="" distance="4.24265" id="Point02" pan="-177.2" skinid="ht_node" target="-80.2/-2.2/100.0" tilt="-19.03" title="" url="{node39}"/>
+      <hotspot description="" distance="8.48603" id="Point03" pan="-81.66" skinid="ht_node" target="8.0/-9.1/100.0" tilt="-13.57" title="" url="{node40}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node39">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node39/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2243.20" author="" capturedatetime="2026-05-31T09:43:26" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:43 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63644444" longitude="-99.02883333" nodeid="node39" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_094321_00_039.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="4.24265" id="Point01" pan="81.1" skinid="ht_node" target="-82.9/-5.8/100.0" tilt="-9.18" title="" url="{node38}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node40">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node40/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2241.70" author="" capturedatetime="2026-05-31T09:46:28" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:46 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63652778" longitude="-99.02886111" nodeid="node40" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_094623_00_040.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="8.48603" id="Point01" pan="-101.28" skinid="ht_node" target="107.7/-4.4/100.0" tilt="-13.4" title="" url="{node38}"/>
+      <hotspot description="" distance="6.82875" id="Point02" pan="-15.27" skinid="ht_node" target="-33.9/-2.7/100.0" tilt="-21.05" title="" url="{node41}"/>
+      <hotspot description="" distance="4.24337" id="Point03" pan="78.17" skinid="ht_node" target="-155.3/0.7/100.0" tilt="-15.06" title="" url="{node42}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node41">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node41/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2241.40" author="" capturedatetime="2026-05-31T09:47:01" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:47 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63647222" longitude="-99.02883333" nodeid="node41" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_094656_00_041.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="6.82875" id="Point01" pan="139.06" skinid="ht_node" target="98.3/-18.4/100.0" tilt="-11.27" title="" url="{node40}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node42">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node42/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2241.30" author="" capturedatetime="2026-05-31T09:47:44" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:47 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63650000" longitude="-99.02883333" nodeid="node42" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_094739_00_042.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="4.24337" id="Point01" pan="93.34" skinid="ht_node" target="-106.2/-2.9/100.0" tilt="-15.53" title="" url="{node40}"/>
+      <hotspot description="" id="Point02" pan="-157.24" skinid="ht_node" target="-22.9/-10.4/100.0" tilt="-15.15" title="" url="{node43}"/>
+      <hotspot description="" id="Point03" pan="-89.06" skinid="ht_node" target="-29.5/-7.8/100.0" tilt="-11.7" title="" url="{node44}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node43">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node43/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2243.80" author="" capturedatetime="2026-05-31T09:48:23" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:48 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63650000" longitude="-99.02883333" nodeid="node43" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_094817_00_043.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="137.61" skinid="ht_node" target="-99.2/1.9/100.0" tilt="-5.07" title="" url="{node42}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node44">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node44/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2235.70" author="" capturedatetime="2026-05-31T09:49:39" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:49 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63650000" longitude="-99.02883333" nodeid="node44" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_094933_00_044.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="177.2" skinid="ht_node" target="88.5/-4.8/100.0" tilt="-19.35" title="" url="{node42}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node45">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node45/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2241.20" author="" capturedatetime="2026-05-31T09:51:21" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:51 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63644444" longitude="-99.02883333" nodeid="node45" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_095116_00_045.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="2.9083" id="Point01" pan="-155.71" skinid="ht_node" target="105.2/-8.4/100.0" tilt="-15.12" title="" url="{node28}"/>
+      <hotspot description="" id="Point02" pan="-13.63" skinid="ht_node" target="-42.4/3.6/100.0" tilt="10.02" title="" url="{node46}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node46">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node46/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2242.00" author="" capturedatetime="2026-05-31T09:52:02" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:52 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63644444" longitude="-99.02883333" nodeid="node46" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_095157_00_046.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="-108.75" skinid="ht_node" target="-113.2/-8.0/100.0" tilt="-32.34" title="" url="{node45}"/>
+      <hotspot description="" distance="10.6918" id="Point02" pan="-76.93" skinid="ht_node" target="-46.3/-9.5/100.0" tilt="9.05" title="" url="{node47}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node47">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node47/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2245.70" author="" capturedatetime="2026-05-31T09:52:51" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:52 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63638889" longitude="-99.02875000" nodeid="node47" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_095246_00_047.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="10.6918" id="Point01" pan="-110.49" skinid="ht_node" target="-114.4/-13.4/100.0" tilt="-28.66" title="" url="{node46}"/>
+      <hotspot description="" id="Point02" pan="-16.44" skinid="ht_node" target="-30.1/-5.3/100.0" tilt="-11.42" title="" url="{node48}"/>
+      <hotspot description="" id="Point03" pan="143.5" skinid="ht_node" target="57.1/-3.2/100.0" tilt="-12.08" title="" url="{node50}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node48">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node48/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2244.90" author="" capturedatetime="2026-05-31T09:53:30" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:53 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63638889" longitude="-99.02875000" nodeid="node48" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_095324_00_048.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="154.2" skinid="ht_node" target="179.5/-7.5/100.0" tilt="-12.21" title="" url="{node47}"/>
+      <hotspot description="" distance="3.089" id="Point02" pan="-30.57" skinid="ht_node" target="11.5/-0.3/100.0" tilt="-7.51" title="" url="{node49}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node49">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node49/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2245.70" author="" capturedatetime="2026-05-31T09:54:20" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:54 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63641667" longitude="-99.02875000" nodeid="node49" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_095414_00_049.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="3.089" id="Point01" pan="-175.28" skinid="ht_node" target="172.0/13.7/100.0" tilt="-9.5" title="" url="{node48}"/>
+      <hotspot customimage="media/logo CEDIT.png" customimageheight="2921" customimagewidth="2897" description="" distance="40.4477" distance3D="16556.4" fov="10" id="Point02" pan="5.55" skinid="ht_node" target="2.7/2.2/100.0" tilt="-3.45" title="" url="{node1}" use3D="1"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node50">
+    <input height="1920" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node50/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1920">
+      <level height="1920" predecode="0" preload="0" width="1920"/>
+      <level height="960" predecode="1" preload="1" width="960"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="2244.20" author="" capturedatetime="2026-05-31T09:55:38" comment="" copyright="" customnodeid="" datetime="31/05/2026 09:55 a. m." description="" heading="0" hideinlist="0" info="" latitude="19.63638889" longitude="-99.02875000" nodeid="node50" source="" tags="secundaria" title="DCIM\Camera01\IMG_20260531_095532_00_050.ins"/>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="175.72" skinid="ht_node" target="-106.0/-9.4/100.0" tilt="-15.08" title="" url="{node47}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <masternode>
+    <userdata author="" comment="" copyright="" description="" tags="" title="" uuid="{8b7c3a57-1b9f-4719-a90e-2ceb8e836f47}"/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+    <hotspots smoothmovement="0">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+    </hotspots>
+  </masternode>
+</tour>
